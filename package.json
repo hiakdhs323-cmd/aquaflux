@@ -1,0 +1,10 @@
+{
+  "name": "aquaflux-water-simulation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive real-time water surface simulation built with WebGL2 and a height-field solver.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
